@@ -17,3 +17,13 @@ Hello there!  I'm Vishva MV<br><br>👋 Passionate student exploring tech for ex
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Vishva2003&icon=5&color=9)](https://visitcount.itsvg.in)
+
+###
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maurodesouza/maurodesouza/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maurodesouza/maurodesouza/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/output/pacman-contribution-graph.svg">
+</picture>
+
+###
