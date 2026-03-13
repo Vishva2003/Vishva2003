@@ -1,3 +1,9 @@
+<div align="right">
+  
+![Profile Views](https://komarev.com/ghpvc/?username=Vishva2003&color=brightgreen&style=for-the-badge&label=PROFILE+VIEWS)
+ 
+</div>
+
 # 💫 About Me:
 Hello there!  I'm Vishva MV<br><br>👋 Passionate student exploring tech for exciting opportunities.  <br> 🕵️Currently on the lookout for exciting opportunities to kickstart my career.<br>🖥️ Love coding, crafting innovative solutions with endless possibilities.  <br>🌟 Quick learner thriving in dynamic, collaborative environments.  <br>💡 Eager to tackle challenges, contribute to impactful projects.  <br>📚 Always exploring new technologies, engaging with online communities.  <br>🚀 Excited to connect, grow personally and professionally. 
 
