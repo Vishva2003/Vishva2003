@@ -159,16 +159,8 @@ Hybrid retrieval that fuses dense vectors, BM25 and a knowledge graph, with a La
 
 ---
 
-## 📊 GitHub Analytics
 
-<div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Vishva2003&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vishva2003&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com/?user=Vishva2003&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-
-</div>
 
 ---
 
